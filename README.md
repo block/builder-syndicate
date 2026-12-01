@@ -1,5 +1,8 @@
 # Builder Syndicate
 
+> [!IMPORTANT]
+> Development on Builder Syndicate has ended. This repository is no longer maintained and will be archived. The code and documentation remain available for reference.
+
 **Builder Syndicate** is a knowledge-sharing platform designed for builders of all kinds. It helps 
 contributors surface what matters, spark meaningful discussion, and learn from each other — with 
 intelligent tooling that gets out of your way. Built for professionals who value signal over noise,
